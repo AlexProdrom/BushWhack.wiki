@@ -1,0 +1,1 @@
+File structure based on the [Codepath](https://guides.codepath.com/android/Organizing-your-Source-Files) advice
