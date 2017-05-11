@@ -1,1 +1,1 @@
-File structure based on the [Codepath](https://guides.codepath.com/android/Organizing-your-Source-Files) advice
+File structure based on the [Codepath](https://guides.codepath.com/android/Organizing-your-Source-Files) advice and also the tips from [Futurice](https://github.com/futurice/android-best-practices#java-packages-architecture)
